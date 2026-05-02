@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard AKSI 5S</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+        background-color: #f4f7f6;
+        color: #333;
+    }
+
+    header {
+        background-color: #2c3e50;
+        color: white;
+        padding: 2rem;
+        text-align: center;
+    }
+
+    .container {
+        max-width: 1000px;
+        margin: 2rem auto;
+        padding: 0 1rem;
+    }
+
+    /* Menggunakan Flexbox untuk Kartu Ringkasan */
+    .summary {
+        display: flex;
+        justify-content: space-between;
+        gap: 1rem;
+        margin-bottom: 2rem;
+        flex-wrap: wrap; /* Agar kartu turun ke bawah jika layar sempit */
+    }
+
+    .card {
+        background: white;
+        flex: 1; /* Setiap kartu akan berbagi ruang yang sama */
+        min-width: 250px;
+        padding: 1.5rem;
+        border-radius: 8px;
+        box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        text-align: center;
+    }
+
+    .score {
+        font-size: 3rem;
+        font-weight: bold;
+        color: #27ae60;
+    }
+
+    /* List Monitoring */
+    .monitoring {
+        background: white;
+        padding: 1.5rem;
+        border-radius: 8px;
+        box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+
+    .list-item {
+        margin: 1rem 0;
+    }
+
+    .bar-container {
+        background: #eee;
+        border-radius: 20px;
+        margin-top: 5px;
+    }
+
+    .bar {
+        background: #3498db;
+        color: white;
+        padding: 5px 15px;
+        border-radius: 20px;
+        font-size: 0.8rem;
+        text-align: right;
+    }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Dashboard AKSI 5S</h1>
+        <p>Adaptif | Kreatif | Solutif | Inovatif</p>
+    </header>
+
+    <main class="container">
+        <section class="summary">
+            <div class="card">
+                <h3>Skor Rata-rata</h3>
+                <div class="score">4.8</div>
+            </div>
+            <div class="card">
+                <h3>Area Terbaik</h3>
+                <div class="info">Gudang Logistik</div>
+            </div>
+            <div class="card">
+                <h3>Temuan Open</h3>
+                <div class="info" style="color: red;">12 Items</div>
+            </div>
+        </section>
+
+        <section class="monitoring">
+            <h2>Peringkat Area (Leaderboard)</h2>
+            <div class="list-item">
+                <span>1. Produksi A</span>
+                <div class="bar-container"><div class="bar" style="width: 95%;">95%</div></div>
+            </div>
+            <div class="list-item">
+                <span>2. Kantor Pusat</span>
+                <div class="bar-container"><div class="bar" style="width: 88%;">88%</div></div>
+            </div>
+            <div class="list-item">
+                <span>3. Bengkel/Workshop</span>
+                <div class="bar-container"><div class="bar" style="width: 75%;">75%</div></div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

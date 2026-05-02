@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // object literal
+        var mhs1 = {
+            nama : "Saeful",
+            umur : 32,
+            ipk : [4,4,4],
+            alamat : {
+                kota : "Bogor",
+                provinsi : "Jawa Barat"
+            }
+        }
+
+        var mhs2 = {
+            nama : "Ardi",
+            umur : 32,
+            ipk : [4,4,4],
+            alamat : {
+                kota : "Bogor",
+                provinsi : "Jawa Barat"
+            }
+        }
+
+        // console.log(mhs1);
+
+        // function Declaratio 
+        function buatObjectMahasiswa(nama,nrp,jurusan)
+        {
+            var mhs = {};
+            mhs.nama = nama;
+            mhs.nrp = nrp;
+            mhs.jurusan = jurusan;
+            return mhs;
+        }
+
+        var mhs3 = buatObjectMahasiswa('Ardi', '123', 'TI');
+        var mhs4 = buatObjectMahasiswa('Saeful;', '124', 'TI');
+
+        // console.log(mhs4);
+
+        // Constructor
+        function Mahasiswa(nama,nrp,jurusan) {
+            this.nama = nama;
+            this.nrp = nrp;
+            this.jurusan = jurusan;
+        }
+
+        var mhs5 = new Mahasiswa('Ardi', '123', 'TI')
+        console.log(mhs5);
+    
+    </script>
+</body>
+</html>

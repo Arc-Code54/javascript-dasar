@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        
+        // this
+        // console.log(this);
+
+        // cara 1 - function declaration
+        // function halo() {
+        //     console.log(this);
+        //     console.log('hello')
+        // }
+
+        // this.halo();
+        // mengembalikan objek global  
+        
+        // cara 2 - object literal
+        var obj = {id : 1, nama : 'ardi'};
+        obj.halo = function() {
+            console.log(this);
+            console.log('halo');
+        }
+        obj.halo();
+        // this mengembalikan objek yang bersangkutan
+        
+
+        // cara 3 - constructor
+        function Halo() {
+            console.log(this);
+            console.log('helo');
+        }
+
+        var obj1 = new halo();
+        var obj2 = new halo();
+        // mengembalikan objek yang baru dibuat
+    </script>
+</body>
+</html>

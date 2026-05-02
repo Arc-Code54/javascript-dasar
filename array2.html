@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array</title>
+</head>
+<body>
+    
+    <script>
+        // Manipulasi Array - Foreach & Map
+        var angka = [1,2,3,4,5,9,8,7,6];
+
+        // forEach
+        // Cara 1
+        // angka.forEach(function(e) {
+        //     console.log(e);
+        // })
+
+        // Cara 2
+        // angka.forEach(function(e, i) {
+        //     console.log('Index ke ' + i + ' adalah angka ke ' + e);
+        // })
+
+        // Map
+        // var angka2 = angka.map(function(e) {
+        //     return e * 3;
+        // })
+        //console.log(angka2.join('-'))
+
+        // Sort
+        console.log(angka.join('-'));
+        angka.sort();
+        console.log(angka.join('-'));
+    </script>
+
+</body>
+</html>
